@@ -35,11 +35,11 @@
 <b>Blog posts:</b>
 
 <!-- BLOG-POST-LIST:START -->
+- [IA no dia a dia de dev: o que vale a pena pra mim](https://valchan.com.br/ia-dia-a-dia-dev/)
+- [O que é um harness &lpar;e por que ele importa&rpar;](https://valchan.com.br/o-que-e-um-harness/)
 - [Dev com TEA + TDAH: meu fluxo de foco](https://valchan.com.br/dev-tea-tdah-fluxo-foco/)
 - [O Engenheiro de Software com Mentalidade de Produto](https://valchan.com.br/book-the-product-minded-engineer-3/)
 - [O Engenheiro de Software com Mentalidade de Produto](https://valchan.com.br/book-the-product-minded-engineer-1/)
-- [O Engenheiro de Software com Mentalidade de Produto](https://valchan.com.br/book-the-product-minded-engineer-2/)
-- [Pós-Graduação em Engenharia de IA Aplicada](https://valchan.com.br/post-grad-ai/)
 <!-- BLOG-POST-LIST:END -->
   
 Icons made by <a href="https://www.flaticon.com/authors/freepik" title="Freepik">Freepik</a><br>
